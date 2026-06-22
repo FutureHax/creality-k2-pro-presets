@@ -1,0 +1,87 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REPO="$(cd "$(dirname "$0")" && pwd)"
+PYTHON="${PYTHON:-python3}"
+
+usage() {
+  cat <<'EOF'
+Usage: apply-k2-pro-presets <command>
+
+Commands:
+  check     Report missing presets, index entries, and broken inherit chains
+  apply     Restore all K2 Pro presets and patch index files (quit Creality Print first)
+  fix-ui    Patch index files (quit Creality Print first)
+  reload    Quit app, patch indices, relaunch, verify 0.2 presets load
+  launch    apply, open Creality Print, wait for sync, then run fix-ui
+  export    Snapshot live presets from Application Support back into this repo
+
+Examples:
+  apply-k2-pro-presets check
+  apply-k2-pro-presets apply
+  apply-k2-pro-presets fix-ui
+EOF
+}
+
+cmd="${1:-}"
+case "$cmd" in
+  check)
+    exec "$PYTHON" - "$REPO" <<'PY'
+import sys
+sys.path.insert(0, sys.argv[1] + "/lib")
+from apply_logic import check, print_check_result
+result = check()
+print_check_result(result)
+sys.exit(0 if result.ok else 1)
+PY
+    ;;
+  apply)
+    exec "$PYTHON" - "$REPO" <<'PY'
+import sys
+sys.path.insert(0, sys.argv[1] + "/lib")
+from apply_logic import apply
+sys.exit(apply())
+PY
+    ;;
+  fix-ui)
+    exec "$PYTHON" - "$REPO" <<'PY'
+import sys
+sys.path.insert(0, sys.argv[1] + "/lib")
+from apply_logic import fix_ui
+sys.exit(fix_ui())
+PY
+    ;;
+  reload)
+    exec "$PYTHON" - "$REPO" <<'PY'
+import sys
+sys.path.insert(0, sys.argv[1] + "/lib")
+from apply_logic import reload
+sys.exit(reload())
+PY
+    ;;
+  launch)
+    exec "$PYTHON" - "$REPO" <<'PY'
+import sys
+sys.path.insert(0, sys.argv[1] + "/lib")
+from apply_logic import launch
+sys.exit(launch())
+PY
+    ;;
+  export)
+    exec "$PYTHON" - "$REPO" <<'PY'
+import sys
+sys.path.insert(0, sys.argv[1] + "/lib")
+from apply_logic import export_presets
+sys.exit(export_presets())
+PY
+    ;;
+  -h|--help|help|"")
+    usage
+    exit 0
+    ;;
+  *)
+    echo "Unknown command: $cmd" >&2
+    usage
+    exit 1
+    ;;
+esac

@@ -1,0 +1,31 @@
+{
+    "descriptionI18n": "K2 Pro 0.2mm nozzle (community preset)",
+    "engineVersion": "3.0.0",
+    "name": "K2 Pro",
+    "nozzleDiameter": [
+        "0.2"
+    ],
+    "printerIntName": "F012",
+    "seriesId": 9,
+    "showVersion": "V3.10.0",
+    "sliceDisplayVersions": [
+        "cxy-old"
+    ],
+    "supMaterialType": [
+        "PLA",
+        "TPU",
+        "PETG",
+        "ABS",
+        "ASA",
+        "PET-CF",
+        "PLA-CF",
+        "PC"
+    ],
+    "thumbnail": "https://pic2-cdn.creality.com/printer/b6a29203a65e890b6c55bd1691c3b21e.webp",
+    "type": 1,
+    "version": "",
+    "xSize": 300,
+    "ySize": 300,
+    "zSize": 300,
+    "zipUrl": ""
+}

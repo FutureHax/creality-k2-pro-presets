@@ -1,0 +1,211 @@
+{
+    "version": 1,
+    "printer": "Creality K2 Pro",
+    "system_files": [
+        {
+            "category": "machine",
+            "filename": "Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/machine/Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "process",
+            "filename": "0.06mm Standard @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/process/0.06mm Standard @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "process",
+            "filename": "0.08mm Standard @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/process/0.08mm Standard @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "process",
+            "filename": "0.10mm Standard @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/process/0.10mm Standard @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "process",
+            "filename": "0.12mm Standard @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/process/0.12mm Standard @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "process",
+            "filename": "0.14mm Standard @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/process/0.14mm Standard @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "CR-ABS @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/CR-ABS @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "CR-PETG @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/CR-PETG @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "CR-PLA @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/CR-PLA @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "CR-PLA Fluo @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/CR-PLA Fluo @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "CR-PLA Matte @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/CR-PLA Matte @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "CR-Silk @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/CR-Silk @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "CR-Wood @Creality K2 Pro 0.4 nozzle.json",
+            "repo_path": "presets/system/filament/CR-Wood @Creality K2 Pro 0.4 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "ENDER FAST PLA @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/ENDER FAST PLA @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "HP-ASA @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/HP-ASA @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "Hyper ABS @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/Hyper ABS @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "Hyper PC @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/Hyper PC @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "Hyper PETG @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/Hyper PETG @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "Hyper PLA @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/system/filament/Hyper PLA @Creality K2 Pro 0.2 nozzle.json"
+        }
+    ],
+    "user_files": [
+        {
+            "category": "machine",
+            "filename": "Stock Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/user/machine/Stock Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "machine",
+            "filename": "Stock Creality K2 Pro 0.2 nozzle.info",
+            "repo_path": "presets/user/machine/Stock Creality K2 Pro 0.2 nozzle.info"
+        },
+        {
+            "category": "process",
+            "filename": "0.06mm Standard @Creality K2 Pro 0.2 nozzle - Custom.json",
+            "repo_path": "presets/user/process/0.06mm Standard @Creality K2 Pro 0.2 nozzle - Custom.json"
+        },
+        {
+            "category": "process",
+            "filename": "0.06mm Standard @Creality K2 Pro 0.2 nozzle - Custom.info",
+            "repo_path": "presets/user/process/0.06mm Standard @Creality K2 Pro 0.2 nozzle - Custom.info"
+        },
+        {
+            "category": "process",
+            "filename": "0.04mm Fine@Creality K2 Pro 0.2 nozzle - HOHansen.json",
+            "repo_path": "presets/user/process/0.04mm Fine@Creality K2 Pro 0.2 nozzle - HOHansen.json"
+        },
+        {
+            "category": "process",
+            "filename": "0.04mm Fine@Creality K2 Pro 0.2 nozzle - HOHansen.info",
+            "repo_path": "presets/user/process/0.04mm Fine@Creality K2 Pro 0.2 nozzle - HOHansen.info"
+        },
+        {
+            "category": "process",
+            "filename": "Dungeons and Derps HQ 2.0@Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/user/process/Dungeons and Derps HQ 2.0@Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "process",
+            "filename": "Dungeons and Derps HQ 2.0@Creality K2 Pro 0.2 nozzle.info",
+            "repo_path": "presets/user/process/Dungeons and Derps HQ 2.0@Creality K2 Pro 0.2 nozzle.info"
+        },
+        {
+            "category": "filament",
+            "filename": "Hyper PLA @Creality K2 Pro 0.2 nozzle - Custom.json",
+            "repo_path": "presets/user/filament/Hyper PLA @Creality K2 Pro 0.2 nozzle - Custom.json"
+        },
+        {
+            "category": "filament",
+            "filename": "Hyper PLA @Creality K2 Pro 0.2 nozzle - Custom.info",
+            "repo_path": "presets/user/filament/Hyper PLA @Creality K2 Pro 0.2 nozzle - Custom.info"
+        },
+        {
+            "category": "filament",
+            "filename": "Hyper PETG @Creality K2 Pro 0.2 nozzle - Custom.json",
+            "repo_path": "presets/user/filament/Hyper PETG @Creality K2 Pro 0.2 nozzle - Custom.json"
+        },
+        {
+            "category": "filament",
+            "filename": "Hyper PETG @Creality K2 Pro 0.2 nozzle - Custom.info",
+            "repo_path": "presets/user/filament/Hyper PETG @Creality K2 Pro 0.2 nozzle - Custom.info"
+        },
+        {
+            "category": "filament",
+            "filename": "Support Hyper PLA @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/user/filament/Support Hyper PLA @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "Support Hyper PLA @Creality K2 Pro 0.2 nozzle.info",
+            "repo_path": "presets/user/filament/Support Hyper PLA @Creality K2 Pro 0.2 nozzle.info"
+        },
+        {
+            "category": "filament",
+            "filename": "Support Hyper PETG @Creality K2 Pro 0.2 nozzle.json",
+            "repo_path": "presets/user/filament/Support Hyper PETG @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "Support Hyper PETG @Creality K2 Pro 0.2 nozzle.info",
+            "repo_path": "presets/user/filament/Support Hyper PETG @Creality K2 Pro 0.2 nozzle.info"
+        }
+    ],
+    "patches": {
+        "machineList": "presets/system/patches/machineList_k2_pro_0.2.json",
+        "profile_version": "presets/system/patches/profile_version_k2_pro_0.2.json",
+        "creality_json": "presets/system/patches/creality_json_entries.json"
+    },
+    "machineList_match": {
+        "name": "K2 Pro",
+        "nozzleDiameter": [
+            "0.2"
+        ],
+        "printerIntName": "F012"
+    },
+    "profile_version_match": {
+        "name": "Creality K2 Pro",
+        "nozzleDiameter": [
+            "0.2"
+        ]
+    },
+    "creality_conf_model": {
+        "model": "Creality K2 Pro",
+        "nozzle_diameter": "0.2;0.4;0.6;0.8"
+    },
+    "machine_model": {
+        "filename": "Creality K2 Pro.json",
+        "repo_path": "presets/system/machine_model/Creality K2 Pro.json",
+        "nozzle_diameter": "0.8;0.6;0.4;0.2"
+    },
+    "profile_zip_name": "F012-0.2.zip"
+}

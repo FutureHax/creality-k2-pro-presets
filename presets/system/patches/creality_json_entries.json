@@ -1,0 +1,84 @@
+{
+    "machine": [
+        {
+            "name": "Creality K2 Pro 0.2 nozzle",
+            "sub_path": "machine/Creality K2 Pro 0.2 nozzle.json"
+        }
+    ],
+    "filament": [
+        {
+            "name": "CR-ABS @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/CR-ABS @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "CR-PETG @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/CR-PETG @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "CR-PLA @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/CR-PLA @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "CR-PLA Fluo @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/CR-PLA Fluo @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "CR-PLA Matte @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/CR-PLA Matte @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "CR-Silk @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/CR-Silk @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "ENDER FAST PLA @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/ENDER FAST PLA @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "HP-ASA @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/HP-ASA @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "Hyper ABS @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/Hyper ABS @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "Hyper PC @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/Hyper PC @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "Hyper PETG @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/Hyper PETG @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "Hyper PLA @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "filament/Hyper PLA @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "CR-Wood @Creality K2 Pro 0.4 nozzle",
+            "sub_path": "filament/CR-Wood @Creality K2 Pro 0.4 nozzle.json"
+        }
+    ],
+    "process": [
+        {
+            "name": "0.06mm Standard @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "process/0.06mm Standard @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "0.08mm Standard @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "process/0.08mm Standard @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "0.10mm Standard @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "process/0.10mm Standard @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "0.12mm Standard @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "process/0.12mm Standard @Creality K2 Pro 0.2 nozzle.json"
+        },
+        {
+            "name": "0.14mm Standard @Creality K2 Pro 0.2 nozzle",
+            "sub_path": "process/0.14mm Standard @Creality K2 Pro 0.2 nozzle.json"
+        }
+    ]
+}
