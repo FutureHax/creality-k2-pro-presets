@@ -1033,6 +1033,7 @@ def copy_presets(config_root: Path, user_id: str) -> tuple[int, int]:
         dst = config_root.parent.parent / "user" / user_id / item["category"] / item["filename"]
         dst.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src, dst)
+        subprocess.run(["chflags", "nouchg", str(dst)], check=False)
         user_count += 1
 
     return system_count, user_count

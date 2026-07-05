@@ -69,6 +69,16 @@
         },
         {
             "category": "filament",
+            "filename": "CR-Wood @Creality K2 Pro 0.6 nozzle.json",
+            "repo_path": "presets/system/filament/CR-Wood @Creality K2 Pro 0.6 nozzle.json"
+        },
+        {
+            "category": "filament",
+            "filename": "CR-Wood @Creality K2 Pro 0.8 nozzle.json",
+            "repo_path": "presets/system/filament/CR-Wood @Creality K2 Pro 0.8 nozzle.json"
+        },
+        {
+            "category": "filament",
             "filename": "ENDER FAST PLA @Creality K2 Pro 0.2 nozzle.json",
             "repo_path": "presets/system/filament/ENDER FAST PLA @Creality K2 Pro 0.2 nozzle.json"
         },
