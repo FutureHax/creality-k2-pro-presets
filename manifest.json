@@ -141,6 +141,16 @@
         },
         {
             "category": "process",
+            "filename": "0.16mm Standard @Creality K2 Pro 0.4 nozzle - HoHansen-TEST.json",
+            "repo_path": "presets/user/process/0.16mm Standard @Creality K2 Pro 0.4 nozzle - HoHansen-TEST.json"
+        },
+        {
+            "category": "process",
+            "filename": "0.16mm Standard @Creality K2 Pro 0.4 nozzle - HoHansen-TEST.info",
+            "repo_path": "presets/user/process/0.16mm Standard @Creality K2 Pro 0.4 nozzle - HoHansen-TEST.info"
+        },
+        {
+            "category": "process",
             "filename": "Dungeons and Derps HQ 2.0@Creality K2 Pro 0.2 nozzle.json",
             "repo_path": "presets/user/process/Dungeons and Derps HQ 2.0@Creality K2 Pro 0.2 nozzle.json"
         },
